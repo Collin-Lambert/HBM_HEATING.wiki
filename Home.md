@@ -14,4 +14,12 @@ To get your own version of this project up and running follow these steps:
 
 6. Navigate to the IP catalog. Right click. Select "Add Repository". Select the directory "IPs" from the downloaded repository.
 
-The project should now be ready to use.
+7. Open the "HBM_TERM" folder and open main.cpp
+
+8. On the first line of the main function change the serial port to the correct one for your device.
+
+9. Build main.cpp with the included makefile and run the executable.
+
+10. Open the Vivado hardware manager and add all the activities channels for both HBMs. This will allow you to see the total throughput.
+
+This should be all you need to successfully get this project up and running
