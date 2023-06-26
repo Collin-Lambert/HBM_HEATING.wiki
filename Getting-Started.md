@@ -1,5 +1,3 @@
-Welcome to the HBM_HEATING wiki!
-
 To get your own version of this project up and running follow these steps:
 
 1. Create a new, empty, Vivado project. The provided XDC file is configured for the Alveo u280 board. If you wish to use a different board you will have to configure accordingly.
