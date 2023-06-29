@@ -1,4 +1,4 @@
-To get your own version of this project up and running follow these steps:
+## Creating the Project
 
 1. Create a new, empty, Vivado project. The provided XDC file is configured for the Alveo u280 board. If you wish to use a different board you will have to configure accordingly.
 
@@ -12,18 +12,22 @@ To get your own version of this project up and running follow these steps:
 
 6. Navigate to the IP catalog. Right click. Select "Add Repository". Select the directory "IPs" from the downloaded repository.
 
-7. Open the "HBM_TERM" folder and open main.cpp
+7. Generate bitstream and program the board.
 
-8. On the first line of the main function change the serial port to the correct one for your device.
+8. Open the Vivado hardware manager and add all the activity channels for both HBMs. This will allow you to see the total throughput.
 
-9. Navigate to the HBM_TERM folder. Type the following...
+This should be all you need to successfully get this project up and running
+
+
+## Using the HBM terminal
+1. Open the "HBM_TERM" folder and open main.cpp
+
+2. On the first line of the main function change the serial port to the correct one for your device.
+
+3. Navigate to the HBM_TERM folder. Type the following...
 - mkdir build
 - cd build
 - cmake ..
 - make
 
-alternatively, just run it from your IDE.
-
-10. Open the Vivado hardware manager and add all the activity channels for both HBMs. This will allow you to see the total throughput.
-
-This should be all you need to successfully get this project up and running
+alternatively, run the program from your IDE.
