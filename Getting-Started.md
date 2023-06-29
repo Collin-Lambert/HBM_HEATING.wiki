@@ -24,6 +24,6 @@ To get your own version of this project up and running follow these steps:
 
 alternatively, just run it from your IDE.
 
-10. Open the Vivado hardware manager and add all the activities channels for both HBMs. This will allow you to see the total throughput.
+10. Open the Vivado hardware manager and add all the activity channels for both HBMs. This will allow you to see the total throughput.
 
 This should be all you need to successfully get this project up and running
