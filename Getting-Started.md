@@ -30,4 +30,6 @@ This should be all you need to successfully get this project up and running
 - cmake ..
 - make
 
+4. Run the generated executable.
+
 alternatively, run the program from your IDE.
