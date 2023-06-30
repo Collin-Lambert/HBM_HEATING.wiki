@@ -19,7 +19,7 @@
 This should be all you need to successfully get this project up and running
 
 
-## Opening the HBM terminal
+## Opening the HBM Terminal
 1. Open the "HBM_TERM" folder and open main.cpp
 
 2. On the first line of the main function change the serial port to the correct one for your device.
