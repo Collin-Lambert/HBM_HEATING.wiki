@@ -1,6 +1,12 @@
 The following is what I found important for this project. More in depth info can be found [here](https://docs.xilinx.com/r/en-US/pg276-axi-hbm/Introduction)
 
 ## Basic Info
+High Bandwidth Memory (HBM) has an operating range of 0-45 degreese celcius. If these chips are to be used in a hard environment, such as on a spacecraft, the must somehow be heated.  
+
+This project aims to create hardware designs that can heat up HBM chips without any external heaters.  
+
+To accomplish this, this project was built using the Xilinx Alveo u280 board. This board contains a Xilinx ultrascale+ FPGA and two HBM chips. Each HBM chip has a capacity of four gigabytes for a total of eight gigabytes. To interact with these chips Xilinx provides the [AXI HBM Controller IP](https://docs.xilinx.com/r/en-US/pg276-axi-hbm)  
+
 The theoretical maximum data rate for the HBM chips is 460 GB/s. Due to the need to perform memory refresh operations, however, the actual maximum throughput is about 7% lower than the maximum. This gives a data rate of about 427 GB/s.
 
 ## HBM addressing
