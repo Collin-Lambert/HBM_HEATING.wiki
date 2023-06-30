@@ -38,12 +38,14 @@ alternatively, run the program from your IDE.
 
 When either "help" or an invalid command is entered the following is shown:
 
-[](https://github.com/Collin-Lambert/HBM_HEATING/blob/main/IMAGES/help.png)
+![](https://github.com/Collin-Lambert/HBM_HEATING/blob/main/IMAGES/help.png)
 
-More in depth descriptions for certain commands are as follows:
+The following are usage examples that apply to read_set, write_set, queued_read_set, and queued_write_set.
 
-read_set. 
+![](https://github.com/Collin-Lambert/HBM_HEATING/blob/main/IMAGES/basic_read_set.png)
 
-HBM > stop  
+![](https://github.com/Collin-Lambert/HBM_HEATING/blob/main/IMAGES/read_set.png)
+
+note: the order of the options doesn't matter
 
 
