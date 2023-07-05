@@ -12,9 +12,11 @@
 
 6. Navigate to the IP catalog. Right click. Select "Add Repository". Select the directory "IPs" from the downloaded repository.
 
-7. Generate bitstream and program the board.
+7. Right click the block diagram and click generate output products.
 
-8. Open the Vivado hardware manager and add all the activity channels for both HBMs. This will allow you to see the total throughput.
+8. Generate bitstream and program the board.
+
+9. Open the Vivado hardware manager and add all the activity channels for both HBMs. This will allow you to see the total throughput.
 
 This should be all you need to successfully get this project up and running
 
