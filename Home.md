@@ -17,6 +17,4 @@ To accomplish this, this project was built using the Xilinx Alveo u280 board. Th
 For this project I've designed an AXI traffic generator. Thus far this traffic generator supports sequential reads, writes, queued reads, and queued writes. The traffic generator has 32 axi controllers to interact with all 32 axi ports on the HBM controller IP. The traffic generator is controlled by a UART which is connected to an external user interface program.
 
 ![](https://github.com/Collin-Lambert/HBM_HEATING/blob/main/IMAGES/Original_System_Design.png)
-
-## Full Implementation / Getting Started
-See the [wiki](https://github.com/Collin-Lambert/HBM_HEATING/wiki)
+![](https://github.com/Collin-Lambert/HBM_HEATING/blob/main/IMAGES/Block_Diagram.png)
