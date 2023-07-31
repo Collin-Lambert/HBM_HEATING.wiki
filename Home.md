@@ -7,7 +7,7 @@ Based on the project found [here](https://github.com/Capstone2022Team17/drgbl)
 
 ## Background
 
-High Bandwidth Memory (HBM) has an operating range of 0-45 degreese celcius. If these chips are to be used in an extreme environment, such as on a spacecraft, the chip must somehow be heated.  
+High Bandwidth Memory (HBM) has an operating range of 0-45 degreese celcius. If these chips are to be used in an extreme environment, such as on a spacecraft, they must somehow be heated.  
 
 This project aims to create hardware designs that can heat up HBM chips without any external heaters.  
 
