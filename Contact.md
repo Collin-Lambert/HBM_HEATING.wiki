@@ -1,3 +1,3 @@
-##Contact Info
+## Contact Info
 
 Email: collinml@byu.edu
