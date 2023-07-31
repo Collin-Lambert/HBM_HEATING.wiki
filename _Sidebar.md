@@ -18,3 +18,5 @@
 
 ## Block Diagram
 - [Diagram](https://github.com/Collin-Lambert/HBM_HEATING/wiki/Block-Diagram)
+
+## Contact
