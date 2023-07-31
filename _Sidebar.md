@@ -20,3 +20,4 @@
 - [Diagram](https://github.com/Collin-Lambert/HBM_HEATING/wiki/Block-Diagram)
 
 ## Contact
+- [Email](https://github.com/Collin-Lambert/HBM_HEATING/wiki/Contact)
