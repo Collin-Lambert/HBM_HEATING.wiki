@@ -111,6 +111,8 @@ For this project I chose to do the reconfiguration by enabling the "Write DRP re
 
 I discovered that I can stably run the HBM chips at 650 MHz but still wanted to option to clock the chips at their officially supported clock rates. Thus, dynamic re-clocking. 
 
+The AXI_LITE_MASTER IP is designed specifically for this purpose
+
 I have clock options for 
 - 650 MHz axi, 144.44 MHz hbm_ref [overclocked]
 - 450 Mhz axi, 100.00 MHz hbm_ref [official maximum]
