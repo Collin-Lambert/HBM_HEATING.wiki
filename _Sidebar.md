@@ -19,7 +19,7 @@
 - [Dynamic Reclocking](https://github.com/Collin-Lambert/HBM_HEATING/wiki/Other-Info#dynamic-reclocking)
 
 ## Findings
-
+- [Reading vs Writing Temps]()
 
 ## FSMs
 - [Base Read/Write FSMs](https://github.com/Collin-Lambert/HBM_HEATING/wiki/FSMs#base-read--write-fsms)
