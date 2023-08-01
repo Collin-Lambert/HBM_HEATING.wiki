@@ -14,6 +14,9 @@
 
 ## Other info
 - [Dynamic Reclocking]()
+- [Traffic Generator IP]()
+- [UART / Control logic IP]()
+- [AXI-LITE Master IP]()
 
 ## Findings
 
