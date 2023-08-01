@@ -78,7 +78,7 @@
 
 ### INPUTS
 - axi_aclk
-  - from clock wizard
+  - from board clock
   - clock for the axi interface and internal IP logic
 - transact
   - from UART / Control IP
