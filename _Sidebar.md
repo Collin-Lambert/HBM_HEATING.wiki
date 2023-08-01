@@ -12,6 +12,8 @@
 - [HBM Queueing](https://github.com/Collin-Lambert/HBM_HEATING/wiki/HBM-info#hbm-queuing)
 - [AXI Info](https://github.com/Collin-Lambert/HBM_HEATING/wiki/HBM-info#axi-info)
 
+## Other info
+
 ## FSMs
 - [Base Read/Write FSMs](https://github.com/Collin-Lambert/HBM_HEATING/wiki/FSMs#base-read--write-fsms)
 - [Queued Read/Write FSMs](https://github.com/Collin-Lambert/HBM_HEATING/wiki/FSMs#queued-read--write-fsms)
@@ -19,6 +21,8 @@
 ## Block Diagram
 - [Functional Overview](https://github.com/Collin-Lambert/HBM_HEATING/wiki/Block-Diagram#functional-overview)
 - [Detailed Diagrams](https://github.com/Collin-Lambert/HBM_HEATING/wiki/Block-Diagram#detailed-diagrams)
+
+## Troubleshooting
 
 ## Contact
 - [Email](https://github.com/Collin-Lambert/HBM_HEATING/wiki/Contact)
