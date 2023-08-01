@@ -18,7 +18,7 @@
 
 ## Block Diagram
 - [Functional Overview](https://github.com/Collin-Lambert/HBM_HEATING/wiki/Block-Diagram#functional-overview)
-- [Detailed Diagrams]()
+- [Detailed Diagrams](https://github.com/Collin-Lambert/HBM_HEATING/wiki/Block-Diagram#detailed-diagrams)
 
 ## Contact
 - [Email](https://github.com/Collin-Lambert/HBM_HEATING/wiki/Contact)
