@@ -13,10 +13,10 @@
 - [AXI Info](https://github.com/Collin-Lambert/HBM_HEATING/wiki/HBM-info#axi-info)
 
 ## Other info
-- [Dynamic Reclocking]()
-- [Traffic Generator IP]()
-- [UART / Control logic IP]()
-- [AXI-LITE Master IP]()
+- [Traffic Generator IP](https://github.com/Collin-Lambert/HBM_HEATING/wiki/Other-Info#traffic-generator-ip)
+- [UART / Control logic IP](https://github.com/Collin-Lambert/HBM_HEATING/wiki/Other-Info#uart--control-logic-ip)
+- [AXI-LITE Master IP](https://github.com/Collin-Lambert/HBM_HEATING/wiki/Other-Info#axi-lite-master-ip)
+- [Dynamic Reclocking](https://github.com/Collin-Lambert/HBM_HEATING/wiki/Other-Info#dynamic-reclocking)
 
 ## Findings
 
