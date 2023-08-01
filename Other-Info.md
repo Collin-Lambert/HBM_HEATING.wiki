@@ -1,10 +1,106 @@
 ## Traffic Generator IP
 ![](https://github.com/Collin-Lambert/HBM_HEATING/blob/main/IMAGES/TG_IP.png)
 
+### INPUTS
+- axi_aclk 
+  - from clock wizard 
+  - clock for the axi interface and internal IP logic
+- csr_start 
+  - from UART / Control IP 
+  - start signal
+- read_or_write 
+  - from UART / Control IP 
+  - signal for which type of operation to perform [read, write, queued read, queued_write]
+- address_inc_csr 
+  - from UART / Control IP 
+  - signal to enable or disable address incrementing
+- port_mask 
+  - from UART / Control IP 
+  - signal that determines if assigned axi port should be enabled
+- transaction_length 
+  - from UART / Control IP 
+  - signal for axi_len
+- axi_arestn
+- transaction_counter_ena 
+  - from UART / Control IP 
+  - enables transaction counting
+
+### OUTPUTS
+- axi 
+  - to HBM controller
+- transaction_inc_out 
+  - to UART / Control IP 
+  - transaction count inc signal
+
 ## UART / Control Logic IP
 ![](https://github.com/Collin-Lambert/HBM_HEATING/blob/main/IMAGES/TX_RX_IP.png)
 
+### INPUTS
+- clk
+- USB_UART_RX
+- transaction_trigger_0 - 31 
+  - from traffic generators
+  - input for each of the 32 transaction_counter_ena signals
+  - transaction counter increments on posedge of transaction_trigger
+- clk_locked 
+  - from clock wizard 
+  - clock signal is stable
+- transaction_complete 
+  - from axi_lite_master 
+  - signifies that the axi transaction completed
+
+### OUTPUTS
+- USB_UART_TX
+- read_write 
+  - to traffic generator
+- address_inc 
+  - to traffic generator
+- start 
+  - to traffic generator
+- port_mask 
+  - to traffic generator
+- length 
+  - to traffic generator
+- transaction_counter_ena 
+  - to traffic generator
+- transact 
+  - to axi lite master 
+  - tell the axi master to begin a transaction
+- clk_addr 
+  - to axi lite master 
+  - specifies which register to write to in the clock wizard
+- clk_data 
+  - to axi lite master 
+  - specifies the data to write to the register in the clock wizard
+
 ## AXI-LITE Master IP
 ![](https://github.com/Collin-Lambert/HBM_HEATING/blob/main/IMAGES/AXI_LITE_IP.png)
+
+### INPUTS
+- axi_aclk
+  - from clock wizard
+  - clock for the axi interface and internal IP logic
+- transact
+  - from UART / Control IP
+  - signals IP to start an axi transaction
+- read_or_write
+  - from constant
+  - held high to only allow writes
+- addr
+  - from UART / Control IP
+  - address to write to
+- write_data
+  - from UART / Control IP
+  - data to write
+- axi_aresetn
+
+### OUTPUTS
+- axi
+  - to clock wizard
+- read_data
+  - not connected
+- transaction_complete
+  - to UART / Control IP
+  - signifies that axi transaction completed
 
 ## Dynamic Reclocking
