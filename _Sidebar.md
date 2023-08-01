@@ -13,6 +13,10 @@
 - [AXI Info](https://github.com/Collin-Lambert/HBM_HEATING/wiki/HBM-info#axi-info)
 
 ## Other info
+- [Dynamic Reclocking]()
+
+## Findings
+
 
 ## FSMs
 - [Base Read/Write FSMs](https://github.com/Collin-Lambert/HBM_HEATING/wiki/FSMs#base-read--write-fsms)
@@ -23,6 +27,7 @@
 - [Detailed Diagrams](https://github.com/Collin-Lambert/HBM_HEATING/wiki/Block-Diagram#detailed-diagrams)
 
 ## Troubleshooting
+- [Terminal Program Issues]()
 
 ## Contact
 - [Email](https://github.com/Collin-Lambert/HBM_HEATING/wiki/Contact)
