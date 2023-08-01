@@ -17,7 +17,8 @@
 - [Queued Read/Write FSMs](https://github.com/Collin-Lambert/HBM_HEATING/wiki/FSMs#queued-read--write-fsms)
 
 ## Block Diagram
-- [Diagram](https://github.com/Collin-Lambert/HBM_HEATING/wiki/Block-Diagram)
+- [Functional Overview](https://github.com/Collin-Lambert/HBM_HEATING/wiki/Block-Diagram#functional-overview)
+- [Detailed Diagrams]()
 
 ## Contact
 - [Email](https://github.com/Collin-Lambert/HBM_HEATING/wiki/Contact)
