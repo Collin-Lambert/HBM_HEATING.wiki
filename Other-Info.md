@@ -37,6 +37,7 @@
 
 ### INPUTS
 - clk
+  - from board clock
 - USB_UART_RX
 - transaction_trigger_0 - 31 
   - from traffic generators
