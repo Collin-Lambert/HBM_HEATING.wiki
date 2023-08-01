@@ -8,4 +8,3 @@
 ![](https://github.com/Collin-Lambert/HBM_HEATING/blob/main/IMAGES/AXI_LITE_IP.png)
 
 ## Dynamic Reclocking
-![](https://github.com/Collin-Lambert/HBM_HEATING/blob/main/IMAGES/AXI_TO_CLK.png)
