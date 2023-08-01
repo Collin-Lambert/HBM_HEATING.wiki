@@ -27,7 +27,7 @@ The HBM address bits are further broken down into the following:
 * bits 10-6 address the columns
 * bit  5 is the second bank group addressing bit
 
-The bank group bits are split as to maximize transaction efficiency.  
+The bank group bits are split as to maximize transaction efficiency. This is due to how the DRAM chips function.  
 
 bits 4-0 must be left untouched by the user. those 5 bits correspond to 32 addresses which are used by the HBM controller. If the user tries to use these bits it will lead to an unaligned axi transaction which greatly reduces the throughput of the HBM.
 
