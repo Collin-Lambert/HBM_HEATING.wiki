@@ -104,4 +104,14 @@
   - to UART / Control IP
   - signifies that axi transaction completed
 
-## Dynamic Reclocking
+## Dynamic Re-clocking
+The Xilinx Clocking Wizard IP provides the option to enable dynamic clock reconfiguration. This enables an AXI 4 lite port that is used for reconfiguration. 
+
+For this project I chose to do the reconfiguration by enabling the "Write DRP registers" option. This allows the axi port to directly write to the configuration registers.
+
+I discovered that I can stably run the HBM chips at 650 MHz but still wanted to option to clock the chips at their officially supported clock rates. Thus, dynamic re-clocking. 
+
+I have clock options for 
+- 650 MHz axi, 144.44 MHz hbm_ref [overclocked]
+- 450 Mhz axi, 100.00 MHz hbm_ref [official maximum]
+- 325 Mhz axi, &nbsp; 72.22 MHz hbm_ref [underclocked]
