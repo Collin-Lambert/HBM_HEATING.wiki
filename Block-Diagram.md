@@ -4,7 +4,9 @@ The following images present a high level overview of the design along with a co
 
 ![](https://github.com/Collin-Lambert/HBM_HEATING/blob/main/IMAGES/Original_System_Design.png)
 
-The componenets contained in the gray box above are pictured below
+
+The components contained in the gray box above are pictured below
+
 
 ![](https://github.com/Collin-Lambert/HBM_HEATING/blob/main/IMAGES/Color_Coded_Block_Diagram.png)
 
